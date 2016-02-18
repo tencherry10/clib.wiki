@@ -1,5 +1,8 @@
 List of available packages. This page is mined to populate `clib-search(1)`.
 
+## Personal
+ - [tencherry10/embedded_semver](https://github.com/tencherry10/embedded_semver) - simple way to embed and readback off a semvar metadata into an executable
+
 ## String manipulation
  - [clibs/buffer](https://github.com/clibs/buffer) - tiny c-string library
  - [nami-doc/trim.c](https://github.com/Nami-Doc/trim.c) - trim a string, in place
