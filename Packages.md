@@ -2,6 +2,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
 
 ## Personal
  - [tencherry10/embedded_semver](https://github.com/tencherry10/embedded_semver) - simple way to embed and readback off a semvar metadata into an executable
+ - [tencherry10/klib-kvec](https://github.com/tencherry10/klib-kvec) - clib enabled klib-kvec
 
 ## String manipulation
  - [clibs/buffer](https://github.com/clibs/buffer) - tiny c-string library
