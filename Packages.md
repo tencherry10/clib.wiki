@@ -7,4 +7,5 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [tencherry10/sds](https://github.com/tencherry10/sds) - clib-enabled antirez's sds string v2
  - [tencherry10/lua](https://github.com/tencherry10/lua) - lua packaged for clib
  - [tencherry10/jansson](https://github.com/tencherry10/jansson) - jansson packaged for clib
+ - [tencherry10/cnats](https://github.com/tencherry10/cnats) - cnats for clib
  - [tencherry10/sophia](https://github.com/tencherry10/sophia) - sophia embedded db for clib
