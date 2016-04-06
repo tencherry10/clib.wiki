@@ -12,3 +12,4 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [tencherry10/sophia](https://github.com/tencherry10/sophia) - sophia embedded db for clib
  - [tencherry10/lmdb](https://github.com/tencherry10/lmdb) - lmdb db for clib
  - [tencherry10/tsc](https://github.com/tencherry10/tsc) - tsc c helper lib
+ - [tencherry10/libev](https://github.com/tencherry10/libev) - libev for clib
